@@ -3,3 +3,4 @@ Flask
 gunicorn
 Flask-SocketIO
 simple-websocket
+eventlet
